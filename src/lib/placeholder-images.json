@@ -1,0 +1,34 @@
+{
+  "placeholderImages": [
+    {
+      "id": "user-avatar",
+      "description": "User avatar placeholder",
+      "imageUrl": "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxwZXJzb24lMjBwb3J0cmFpdHxlbnwwfHx8fDE3Njc2MzU5OTV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "person portrait"
+    },
+    {
+      "id": "campus-map",
+      "description": "A map of the university campus.",
+      "imageUrl": "https://images.unsplash.com/photo-1631388167553-8f9cda9cf1a0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxjYW1wdXMlMjBtYXB8ZW58MHx8fHwxNzY3NzA3MDMwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "campus map"
+    },
+    {
+      "id": "floor-ground",
+      "description": "Map of the ground floor of the main building.",
+      "imageUrl": "https://images.unsplash.com/photo-1543269865-cbf427effbad?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxhcmNoaXRlY3R1cmUlMjBwbGFufGVufDB8fHx8MTcyMjE3NDExNHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "architectural plan"
+    },
+    {
+      "id": "floor-first",
+      "description": "Map of the first floor of the main building.",
+      "imageUrl": "https://images.unsplash.com/photo-1617397228811-49a8848f95a7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxhcmNoaXRlY3R1cmUlMjBwbGFufGVufDB8fHx8MTcyMjE3NDExNHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "architectural plan"
+    },
+    {
+      "id": "floor-second",
+      "description": "Map of the second floor of the main building.",
+      "imageUrl": "https://images.unsplash.com/photo-1593113646773-467915335955?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMXx8YXJjaGl0ZWN0dXJlJTIwcGxhbnxlbnwwfHx8fDE3MjIxNzQxMTR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "architectural plan"
+    }
+  ]
+}
